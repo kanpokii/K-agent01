@@ -1,4 +1,4 @@
-# Agent Hub
+# K-Agent01
 
 **A tiny team of cute AI agents that lives in the corner of your screen.**
 
@@ -84,7 +84,7 @@ The app asks for **full access** so it can start Claude Code. This lets it read 
 
 ## How it works
 
-Agent Hub is a single `index.html` that runs as a **Claude artifact**. There is no server and no API key.
+K-Agent01 is a single `index.html` that runs as a **Claude artifact**. There is no server and no API key.
 
 | Capability | Used for |
 |---|---|
