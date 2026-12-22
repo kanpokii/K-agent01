@@ -58,7 +58,11 @@ Want more? Press **+** to make your own agent: pick a shape, a face, a colour, a
 
 Open the same artifact in the Claude app on a phone or tablet. Chats and memory are shared with the desktop app.
 
-<img src="images/phone.png" width="60%" alt="Home screen and a chat on a phone">
+<p align="center">
+  <img src="images/phone-screens.png" width="70%" alt="Home screen and a chat on a phone">
+</p>
+
+<p align="center"><em>Left: who is working and who needs you. Right: a chat with Yellow.</em></p>
 
 ## Try it yourself
 
